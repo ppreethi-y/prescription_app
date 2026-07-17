@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+pytesseract
+pillow
+numpy
+pandas
+fuzzywuzzy
+python-Levenshtein
+scikit-learn
+seaborn
+matplotlib
